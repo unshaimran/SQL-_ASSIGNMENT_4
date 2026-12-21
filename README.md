@@ -23,8 +23,8 @@ This assignment is based on SQL Server practice using DDL and DML commands. It c
 To improve practical SQL skills and understand database management through hands-on exercises.
 
 ## Author
-**NAME : UNSHA SIDDIQUI**
-**ROLL NO : 913440**
-**DATE : 20 - DEC - 2026**
-**BATCH NO : 07**
-**COURSE : MULTI CLOUD DATA ENGINEERING**
+- **NAME : UNSHA SIDDIQUI**
+- **ROLL NO : 913440**
+- **DATE : 20 - DEC - 2026**
+- **BATCH NO : 07**
+- **COURSE : MULTI CLOUD DATA ENGINEERING**
